@@ -1,4 +1,4 @@
-![Jorge Manoel Serafim, Analyste de données](assets/banner_fr.svg)
+![Jorge Manoel Serafim, Analyste de données](assets/profile_banner_fr.svg)
 
 **Français** | [English](README.en.md) | [Português](README.pt.md)
 
