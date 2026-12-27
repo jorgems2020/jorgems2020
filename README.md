@@ -8,7 +8,7 @@ Ville de Québec
 
 > **In short:** data analyst in Québec City, with 17+ years in industrial maintenance. Python, pandas, SQL. [Full English version](README.en.md)
 
-## Projet vedette
+## Projets vedettes
 
 ### [Analyse des prix de véhicules d'occasion](https://github.com/jorgems2020/my_project_sprint5)
 
@@ -17,6 +17,14 @@ Ville de Québec
 [![Prix médian selon la valeur du compteur](assets/price_by_odometer_fr.png)](https://github.com/jorgems2020/my_project_sprint5)
 
 **[Voir le projet](https://github.com/jorgems2020/my_project_sprint5)** · **[Ouvrir l'application](https://analise-dados-veiculos.onrender.com/?lang=fr)**
+
+### [Megaline : quel forfait rapporte le plus?](https://github.com/jorgems2020/analyse-forfaits-megaline)
+
+Comparaison de deux forfaits prépayés à partir de l'usage de 500 clients. Ultimate rapporte 72,31 $ par client et par mois, contre 60,71 $ pour Surf, un écart confirmé par un test d'hypothèse.
+
+[![Revenu mensuel moyen par client et par forfait](assets/revenue_by_plan_fr.png)](https://github.com/jorgems2020/analyse-forfaits-megaline)
+
+**[Voir le projet](https://github.com/jorgems2020/analyse-forfaits-megaline)**
 
 ## Projets à venir
 

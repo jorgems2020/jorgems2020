@@ -6,7 +6,7 @@ Transformo dados brutos em respostas claras para o negócio. Meus **mais de 17 a
 
 Ville de Québec, Canadá
 
-## Projeto em destaque
+## Projetos em destaque
 
 ### [Análise de Preços de Veículos Usados](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.pt.md)
 
@@ -15,6 +15,14 @@ Ville de Québec, Canadá
 [![Preço mediano por valor do odômetro](assets/price_by_odometer_pt.png)](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.pt.md)
 
 **[Ver o projeto](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.pt.md)** · **[Abrir o aplicativo](https://analise-dados-veiculos.onrender.com/?lang=pt)**
+
+### [Megaline: qual plano rende mais?](https://github.com/jorgems2020/analyse-forfaits-megaline/blob/main/README.pt.md)
+
+Comparação de dois planos pré-pagos com base no uso de 500 clientes. O Ultimate rende $ 72,31 por cliente por mês, contra $ 60,71 no Surf, uma diferença confirmada por teste de hipótese.
+
+[![Receita mensal média por cliente e plano](assets/revenue_by_plan_pt.png)](https://github.com/jorgems2020/analyse-forfaits-megaline/blob/main/README.pt.md)
+
+**[Ver o projeto](https://github.com/jorgems2020/analyse-forfaits-megaline/blob/main/README.pt.md)**
 
 ## Próximos projetos
 

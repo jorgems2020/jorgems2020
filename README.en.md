@@ -6,7 +6,7 @@ I turn raw data into clear answers for the business. **17+ years in industrial m
 
 Québec City, Canada
 
-## Featured project
+## Featured projects
 
 ### [Used Vehicle Price Analysis](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.en.md)
 
@@ -15,6 +15,14 @@ Québec City, Canada
 [![Median price by odometer reading](assets/price_by_odometer_en.png)](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.en.md)
 
 **[View the project](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.en.md)** · **[Open the app](https://analise-dados-veiculos.onrender.com/?lang=en)**
+
+### [Megaline: which plan earns the most?](https://github.com/jorgems2020/analyse-forfaits-megaline/blob/main/README.en.md)
+
+Comparison of two prepaid plans based on the usage of 500 customers. Ultimate earns $72.31 per customer per month, compared with $60.71 for Surf, a difference confirmed by a hypothesis test.
+
+[![Average monthly revenue per customer by plan](assets/revenue_by_plan_en.png)](https://github.com/jorgems2020/analyse-forfaits-megaline/blob/main/README.en.md)
+
+**[View the project](https://github.com/jorgems2020/analyse-forfaits-megaline/blob/main/README.en.md)**
 
 ## Coming next
 
