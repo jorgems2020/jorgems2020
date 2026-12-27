@@ -1,0 +1,38 @@
+![Jorge Manoel Serafim, Analista de Dados Júnior](assets/banner_pt.svg)
+
+[Français](README.md) | [English](README.en.md) | **Português**
+
+Transformo dados brutos em respostas claras para o negócio. Meus **mais de 17 anos em manutenção industrial** me ensinaram a buscar a causa do problema, verificar os fatos e pensar em paradas e custos. Hoje aplico esse mesmo rigor à análise de dados.
+
+Ville de Québec, Canadá
+
+## Projeto em destaque
+
+### [Análise de Preços de Veículos Usados](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.pt.md)
+
+51.525 anúncios analisados para entender o que faz variar o preço anunciado. O preço mediano cai de $ 20.500 para $ 4.500 conforme o odômetro.
+
+[![Preço mediano por valor do odômetro](assets/price_by_odometer_pt.png)](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.pt.md)
+
+**[Ver o projeto](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.pt.md)** · **[Abrir o aplicativo](https://analise-dados-veiculos.onrender.com/)**
+
+## Próximos projetos
+
+- **Zuber**: consultas SQL, coleta de dados da web e teste de hipótese sobre a duração das corridas
+- **Y.Afisha**: análise de marketing com coortes, LTV, CAC e recomendação de investimento
+- **Vendas de videogames**: ciclo de vida das plataformas e planejamento para 2017
+
+## Competências
+
+| | |
+|---|---|
+| **Análise** | Python, pandas, NumPy, estatística, testes de hipótese |
+| **Dados** | SQL, limpeza, junções, agregações |
+| **Visualização** | Matplotlib, Plotly Express, Streamlit |
+| **Ferramentas** | Jupyter Notebook, Git, GitHub, VS Code |
+
+## Formação
+
+- Análise de dados, TripleTen (em andamento)
+- Tecnologia em Análise e Desenvolvimento de Sistemas, Anhanguera Educacional (Brasil)
+- Bacharelado em Engenharia Mecânica, Anhanguera Educacional (Brasil)

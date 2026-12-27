@@ -1,0 +1,38 @@
+![Jorge Manoel Serafim, Junior Data Analyst](assets/banner_en.svg)
+
+[Français](README.md) | **English** | [Português](README.pt.md)
+
+I turn raw data into clear answers for the business. **17+ years in industrial maintenance** taught me to look for the root cause, check the facts and think in terms of downtime and cost. I now bring that same rigour to data analysis.
+
+Québec City, Canada
+
+## Featured project
+
+### [Used Vehicle Price Analysis](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.en.md)
+
+51,525 listings analysed to understand what drives the asking price. The median price falls from $20,500 to $4,500 depending on the odometer reading.
+
+[![Median price by odometer reading](assets/price_by_odometer_en.png)](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.en.md)
+
+**[View the project](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.en.md)** · **[Open the app](https://analise-dados-veiculos.onrender.com/)**
+
+## Coming next
+
+- **Zuber**: SQL queries, web data collection and a hypothesis test on ride duration
+- **Y.Afisha**: marketing analysis with cohorts, LTV, CAC and an investment recommendation
+- **Video game sales**: platform life cycles and planning for 2017
+
+## Skills
+
+| | |
+|---|---|
+| **Analysis** | Python, pandas, NumPy, statistics, hypothesis testing |
+| **Data** | SQL, cleaning, joins, aggregations |
+| **Visualization** | Matplotlib, Plotly Express, Streamlit |
+| **Tools** | Jupyter Notebook, Git, GitHub, VS Code |
+
+## Education
+
+- Data analysis, TripleTen (in progress)
+- Technology degree in systems analysis and development, Anhanguera Educacional (Brazil)
+- Bachelor's degree in mechanical engineering, Anhanguera Educacional (Brazil)

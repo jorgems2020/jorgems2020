@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-label="Jorge Manoel Serafim, Analyste de données junior">
+<rect width="1200" height="240" rx="14" fill="#10243e"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif"><text x="60" y="98" font-size="50" font-weight="700" fill="#ffffff">Jorge Manoel Serafim</text>
+<text x="60" y="146" font-size="30" fill="#8fc3fb">Analyste de données junior</text><text x="60" y="190" font-size="21" fill="#c9d6e6">Python · pandas · SQL · visualisation</text></g>
+<rect x="900" y="60" width="30" height="130" rx="3" fill="#5aa5f5"/><rect x="946" y="98" width="30" height="92" rx="3" fill="#5aa5f5"/><rect x="992" y="124" width="30" height="66" rx="3" fill="#5aa5f5"/><rect x="1038" y="142" width="30" height="48" rx="3" fill="#5aa5f5"/><rect x="1084" y="156" width="30" height="34" rx="3" fill="#f47230"/><line x1="888" y1="191" x2="1126" y2="191" stroke="#6b829e" stroke-width="2"/>
+</svg>
