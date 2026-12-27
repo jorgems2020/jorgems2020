@@ -4,7 +4,7 @@
 
 Transformo dados brutos em respostas claras para o negócio. Meus **mais de 17 anos em manutenção industrial** me ensinaram a buscar a causa do problema, verificar os fatos e pensar em paradas e custos. Hoje aplico esse mesmo rigor à análise de dados.
 
-Ville de Québec, Canadá
+Ville de Québec, Canadá · **[LinkedIn](https://www.linkedin.com/in/jorge-manoel-serafim-ba583035/)**
 
 ## Projetos em destaque
 

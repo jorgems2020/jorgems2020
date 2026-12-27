@@ -4,7 +4,7 @@
 
 I turn raw data into clear answers for the business. **17+ years in industrial maintenance** taught me to look for the root cause, check the facts and think in terms of downtime and cost. I now bring that same rigour to data analysis.
 
-Québec City, Canada
+Québec City, Canada · **[LinkedIn](https://www.linkedin.com/in/jorge-manoel-serafim-ba583035/)**
 
 ## Featured projects
 

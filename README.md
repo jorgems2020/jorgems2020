@@ -4,7 +4,7 @@
 
 Je transforme des données brutes en réponses claires pour l'entreprise. Mes **17 ans et plus en maintenance industrielle** m'ont appris à chercher la cause d'un problème, à vérifier les faits et à penser en temps d'arrêt et en coûts. J'applique aujourd'hui cette rigueur à l'analyse de données.
 
-Ville de Québec
+Ville de Québec · **[LinkedIn](https://www.linkedin.com/in/jorge-manoel-serafim-ba583035/)**
 
 > **In short:** data analyst in Québec City, with 17+ years in industrial maintenance. Python, pandas, SQL. [Full English version](README.en.md)
 
