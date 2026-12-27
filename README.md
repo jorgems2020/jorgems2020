@@ -1,4 +1,4 @@
-![Jorge Manoel Serafim, Analyste de données junior](assets/banner_fr.svg)
+![Jorge Manoel Serafim, Analyste de données](assets/banner_fr.svg)
 
 **Français** | [English](README.en.md) | [Português](README.pt.md)
 
@@ -6,7 +6,7 @@ Je transforme des données brutes en réponses claires pour l'entreprise. Mes **
 
 Ville de Québec
 
-> **In short:** junior data analyst in Québec City, with 17+ years in industrial maintenance. Python, pandas, SQL. [Full English version](README.en.md)
+> **In short:** data analyst in Québec City, with 17+ years in industrial maintenance. Python, pandas, SQL. [Full English version](README.en.md)
 
 ## Projet vedette
 
