@@ -14,7 +14,7 @@ Québec City, Canada
 
 [![Median price by odometer reading](assets/price_by_odometer_en.png)](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.en.md)
 
-**[View the project](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.en.md)** · **[Open the app](https://analise-dados-veiculos.onrender.com/)**
+**[View the project](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.en.md)** · **[Open the app](https://analise-dados-veiculos.onrender.com/?lang=en)**
 
 ## Coming next
 

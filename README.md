@@ -16,7 +16,7 @@ Ville de Québec
 
 [![Prix médian selon la valeur du compteur](assets/price_by_odometer_fr.png)](https://github.com/jorgems2020/my_project_sprint5)
 
-**[Voir le projet](https://github.com/jorgems2020/my_project_sprint5)** · **[Ouvrir l'application](https://analise-dados-veiculos.onrender.com/)**
+**[Voir le projet](https://github.com/jorgems2020/my_project_sprint5)** · **[Ouvrir l'application](https://analise-dados-veiculos.onrender.com/?lang=fr)**
 
 ## Projets à venir
 

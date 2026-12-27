@@ -14,7 +14,7 @@ Ville de Québec, Canadá
 
 [![Preço mediano por valor do odômetro](assets/price_by_odometer_pt.png)](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.pt.md)
 
-**[Ver o projeto](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.pt.md)** · **[Abrir o aplicativo](https://analise-dados-veiculos.onrender.com/)**
+**[Ver o projeto](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.pt.md)** · **[Abrir o aplicativo](https://analise-dados-veiculos.onrender.com/?lang=pt)**
 
 ## Próximos projetos
 
