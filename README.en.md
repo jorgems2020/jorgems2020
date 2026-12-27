@@ -24,11 +24,18 @@ Comparison of two prepaid plans based on the usage of 500 customers. Ultimate ea
 
 **[View the project](https://github.com/jorgems2020/analyse-forfaits-megaline/blob/main/README.en.md)**
 
+### [Video Game Sales: What Makes a Hit?](https://github.com/jorgems2020/analyse-ventes-jeux-video/blob/main/README.en.md)
+
+16,715 games analysed to guide the 2017 campaigns. Action sells more in total, but Shooter sells four times more per game. Critic scores are linked to sales, user scores are not.
+
+[![Total sales and average per game by genre](assets/sales_by_genre_en.png)](https://github.com/jorgems2020/analyse-ventes-jeux-video/blob/main/README.en.md)
+
+**[View the project](https://github.com/jorgems2020/analyse-ventes-jeux-video/blob/main/README.en.md)**
+
 ## Coming next
 
 - **Zuber**: SQL queries, web data collection and a hypothesis test on ride duration
 - **Y.Afisha**: marketing analysis with cohorts, LTV, CAC and an investment recommendation
-- **Video game sales**: platform life cycles and planning for 2017
 
 ## Skills
 

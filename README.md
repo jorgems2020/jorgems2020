@@ -26,11 +26,18 @@ Comparaison de deux forfaits prépayés à partir de l'usage de 500 clients. Ult
 
 **[Voir le projet](https://github.com/jorgems2020/analyse-forfaits-megaline)**
 
+### [Ventes de jeux vidéo : qu'est-ce qui fait un succès?](https://github.com/jorgems2020/analyse-ventes-jeux-video)
+
+16 715 jeux analysés pour orienter les campagnes de 2017. Action vend plus au total, mais Shooter vend quatre fois plus par jeu. La note des critiques est liée aux ventes, pas celle des joueurs.
+
+[![Ventes totales et moyenne par jeu selon le genre](assets/sales_by_genre_fr.png)](https://github.com/jorgems2020/analyse-ventes-jeux-video)
+
+**[Voir le projet](https://github.com/jorgems2020/analyse-ventes-jeux-video)**
+
 ## Projets à venir
 
 - **Zuber** : requêtes SQL, collecte de données web et test d'hypothèse sur la durée des trajets
 - **Y.Afisha** : analyse marketing, cohortes, LTV, CAC et recommandation d'investissement
-- **Ventes de jeux vidéo** : cycle de vie des plateformes et planification 2017
 
 ## Compétences
 

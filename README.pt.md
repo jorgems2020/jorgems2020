@@ -24,11 +24,18 @@ Comparação de dois planos pré-pagos com base no uso de 500 clientes. O Ultima
 
 **[Ver o projeto](https://github.com/jorgems2020/analyse-forfaits-megaline/blob/main/README.pt.md)**
 
+### [Vendas de Videogames: o que faz um jogo ter sucesso?](https://github.com/jorgems2020/analyse-ventes-jeux-video/blob/main/README.pt.md)
+
+16.715 jogos analisados para orientar as campanhas de 2017. Action vende mais no total, mas Shooter vende quatro vezes mais por jogo. A nota da crítica tem relação com as vendas, a do usuário não.
+
+[![Vendas totais e média por jogo segundo o gênero](assets/sales_by_genre_pt.png)](https://github.com/jorgems2020/analyse-ventes-jeux-video/blob/main/README.pt.md)
+
+**[Ver o projeto](https://github.com/jorgems2020/analyse-ventes-jeux-video/blob/main/README.pt.md)**
+
 ## Próximos projetos
 
 - **Zuber**: consultas SQL, coleta de dados da web e teste de hipótese sobre a duração das corridas
 - **Y.Afisha**: análise de marketing com coortes, LTV, CAC e recomendação de investimento
-- **Vendas de videogames**: ciclo de vida das plataformas e planejamento para 2017
 
 ## Competências
 
