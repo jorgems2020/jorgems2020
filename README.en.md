@@ -8,13 +8,13 @@ Québec City, Canada
 
 ## Featured projects
 
-### [Used Vehicle Price Analysis](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.en.md)
+### [Used Vehicle Price Analysis](https://github.com/jorgems2020/analyse-prix-vehicules/blob/main/README.en.md)
 
 51,525 listings analysed to understand what drives the asking price. The median price falls from $20,500 to $4,500 depending on the odometer reading.
 
-[![Median price by odometer reading](assets/price_by_odometer_en.png)](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.en.md)
+[![Median price by odometer reading](assets/price_by_odometer_en.png)](https://github.com/jorgems2020/analyse-prix-vehicules/blob/main/README.en.md)
 
-**[View the project](https://github.com/jorgems2020/my_project_sprint5/blob/main/README.en.md)** · **[Open the app](https://analise-dados-veiculos.onrender.com/?lang=en)**
+**[View the project](https://github.com/jorgems2020/analyse-prix-vehicules/blob/main/README.en.md)** · **[Open the app](https://analise-dados-veiculos.onrender.com/?lang=en)**
 
 ### [Megaline: which plan earns the most?](https://github.com/jorgems2020/analyse-forfaits-megaline/blob/main/README.en.md)
 

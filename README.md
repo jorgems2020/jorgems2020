@@ -10,13 +10,13 @@ Ville de Québec
 
 ## Projets vedettes
 
-### [Analyse des prix de véhicules d'occasion](https://github.com/jorgems2020/my_project_sprint5)
+### [Analyse des prix de véhicules d'occasion](https://github.com/jorgems2020/analyse-prix-vehicules)
 
 51 525 annonces analysées pour comprendre ce qui fait varier le prix affiché. Le prix médian passe de 20 500 $ à 4 500 $ selon la valeur du compteur.
 
-[![Prix médian selon la valeur du compteur](assets/price_by_odometer_fr.png)](https://github.com/jorgems2020/my_project_sprint5)
+[![Prix médian selon la valeur du compteur](assets/price_by_odometer_fr.png)](https://github.com/jorgems2020/analyse-prix-vehicules)
 
-**[Voir le projet](https://github.com/jorgems2020/my_project_sprint5)** · **[Ouvrir l'application](https://analise-dados-veiculos.onrender.com/?lang=fr)**
+**[Voir le projet](https://github.com/jorgems2020/analyse-prix-vehicules)** · **[Ouvrir l'application](https://analise-dados-veiculos.onrender.com/?lang=fr)**
 
 ### [Megaline : quel forfait rapporte le plus?](https://github.com/jorgems2020/analyse-forfaits-megaline)
 
