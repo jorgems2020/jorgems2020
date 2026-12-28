@@ -34,9 +34,16 @@ Comparaison de deux forfaits prépayés à partir de l'usage de 500 clients. Ult
 
 **[Voir le projet](https://github.com/jorgems2020/analyse-ventes-jeux-video)**
 
+### [Zuber : analyse des courses de taxi à Chicago](https://github.com/jorgems2020/analyse-taxis-chicago)
+
+Requêtes SQL, web scraping et test d'hypothèse pour préparer le lancement d'un service de covoiturage. Quatre quartiers reçoivent 57 % des arrivées. Les courses vers l'aéroport sont plus longues sous la pluie, mais l'heure de la journée explique une partie de l'écart.
+
+[![Dix premiers quartiers de destination](assets/top_dropoffs_fr.png)](https://github.com/jorgems2020/analyse-taxis-chicago)
+
+**[Voir le projet](https://github.com/jorgems2020/analyse-taxis-chicago)**
+
 ## Projets à venir
 
-- **Zuber** : requêtes SQL, collecte de données web et test d'hypothèse sur la durée des trajets
 - **Y.Afisha** : analyse marketing, cohortes, LTV, CAC et recommandation d'investissement
 
 ## Compétences

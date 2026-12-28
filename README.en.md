@@ -32,9 +32,16 @@ Comparison of two prepaid plans based on the usage of 500 customers. Ultimate ea
 
 **[View the project](https://github.com/jorgems2020/analyse-ventes-jeux-video/blob/main/README.en.md)**
 
+### [Zuber: Chicago Taxi Trip Analysis](https://github.com/jorgems2020/analyse-taxis-chicago/blob/main/README.en.md)
+
+SQL queries, web scraping and a hypothesis test to prepare the launch of a ride-sharing service. Four neighborhoods receive 57% of drop-offs. Airport trips take longer in the rain, but the hour of the day explains part of the gap.
+
+[![Top ten drop-off neighborhoods](assets/top_dropoffs_en.png)](https://github.com/jorgems2020/analyse-taxis-chicago/blob/main/README.en.md)
+
+**[View the project](https://github.com/jorgems2020/analyse-taxis-chicago/blob/main/README.en.md)**
+
 ## Coming next
 
-- **Zuber**: SQL queries, web data collection and a hypothesis test on ride duration
 - **Y.Afisha**: marketing analysis with cohorts, LTV, CAC and an investment recommendation
 
 ## Skills

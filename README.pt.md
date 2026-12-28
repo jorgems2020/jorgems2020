@@ -32,9 +32,16 @@ Comparação de dois planos pré-pagos com base no uso de 500 clientes. O Ultima
 
 **[Ver o projeto](https://github.com/jorgems2020/analyse-ventes-jeux-video/blob/main/README.pt.md)**
 
+### [Zuber: análise de corridas de táxi em Chicago](https://github.com/jorgems2020/analyse-taxis-chicago/blob/main/README.pt.md)
+
+Consultas SQL, web scraping e teste de hipótese para preparar o lançamento de um serviço de caronas. Quatro bairros recebem 57% dos desembarques. As corridas até o aeroporto são mais longas com chuva, mas a hora do dia explica parte da diferença.
+
+[![Dez principais bairros de destino](assets/top_dropoffs_pt.png)](https://github.com/jorgems2020/analyse-taxis-chicago/blob/main/README.pt.md)
+
+**[Ver o projeto](https://github.com/jorgems2020/analyse-taxis-chicago/blob/main/README.pt.md)**
+
 ## Próximos projetos
 
-- **Zuber**: consultas SQL, coleta de dados da web e teste de hipótese sobre a duração das corridas
 - **Y.Afisha**: análise de marketing com coortes, LTV, CAC e recomendação de investimento
 
 ## Competências
